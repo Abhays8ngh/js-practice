@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    *{
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+    html,body{
+        height: 100%;
+        width: 100%;
+
+    }
+    body{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 20px;
+        background-color: rgb(30, 28, 28);
+        color: rgb(143, 140, 140);
+    }
+    input{
+        outline: none;
+        color: white;
+        border: none;
+        background-color: rgb(67, 63, 63);
+        padding: 10px;
+        border-radius: 10px;
+        box-shadow: 2px 5px 10px rgba(80, 79, 78, 0.4);
+    }
+    input:focus{
+        background-color: #0b0b0b;
+    }
+    /* Chrome, Edge, Safari */
+input::-webkit-inner-spin-button,
+input::-webkit-outer-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
+}
+
+/* Firefox */
+input[type="number"] {
+    appearance: textfield;
+    -moz-appearance: textfield;
+}
+</style>
+<body>
+    <h2>Age checker</h2>
+    <input type="number" placeholder="Enter age ">
+   <p ></p>
+    <script src="index.js"></script>
+</body>
+</html>
